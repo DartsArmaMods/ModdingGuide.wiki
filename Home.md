@@ -10,10 +10,10 @@ This guide will *not* be all encompassing. Its goal is to teach the basics of Ar
 This is the general outline that this guide will follow. Hopefully at the end of this guide, you will have a functioning mod and understand the basics of Arma's config system.
 
 1. Prerequisites (WIP)
-  - Required and recommended programs to install
+    - Required and recommended programs to install
 2. Setting up your mod (WIP)
-  - How to set up a GitHub repository, and clone it on your machine
+    - How to set up a GitHub repository, and clone it on your machine
 3. Creating a custom uniform (WIP)
-  - Creating a custom uniform to learn the basics
+    - Creating a custom uniform to learn the basics
 4. Building, testing, and releasing (WIP)
-  - How to test your mod on your machine, and how to set up a release for the Steam workshop
+    - How to test your mod on your machine, and how to set up a release for the Steam workshop
