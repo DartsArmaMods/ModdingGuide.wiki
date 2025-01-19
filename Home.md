@@ -4,6 +4,12 @@
 
 If you're reading this, you likely want to learn how to mod Arma 3. As someone who has spent countless hours modding Arma, I want to warn you upfront that learning will most likely be hard, frustrating, and probably tedious. Arma is an old game and has countless quirks that frustrate new and experienced modders alike. With that being said, if you do choose to learn, this guide will help you learn the basics of modding in modern times.
 
+This guide expects you to know a few things.
+1. Basic computer knowledge
+    - What is a file? What is a folder? What is a directory?
+2. How to read
+    - This guide will link to guides for other programs and tools, you are expected to know how to read these.
+
 This guide will *not* be all encompassing. Its goal is to teach the basics of Arma config. Scripting using Arma's SQF language can be a learning process all on its own.
 
 ## Outline
