@@ -6,7 +6,7 @@ If you're reading this, you likely want to learn how to mod Arma 3. As someone w
 
 This guide will *not* be all encompassing. Its goal is to teach the basics of Arma config. Scripting using Arma's SQF language can be a learning process all on its own.
 
-## Steps
+## Outline
 This is the general outline that this guide will follow. Hopefully at the end of this guide, you will have a functioning mod and understand the basics of Arma's config system.
 
 1. Prerequisites (WIP)
